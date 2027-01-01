@@ -1,5 +1,7 @@
 # Analizador de ajedrez
 
+**Para usarlo:** https://analizador-de-ajedrez.pages.dev
+
 Revisa partidas de ajedrez en el navegador, gratis y en español. Versión compilada.
 
 Trae las partidas con la API pública de Chess.com.
