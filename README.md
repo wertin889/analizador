@@ -1,12 +1,16 @@
-# Analizador de ajedrez
+# Review Your Chess
 
-**Para usarlo:** https://analizador-de-ajedrez.pages.dev
+**Use it here:** https://reviewyourchess.pages.dev
 
-Revisa partidas de ajedrez en el navegador, gratis y en español. Versión compilada.
+Free game review for your Chess.com games, right in the browser. In English and Spanish. This repository holds the compiled version.
 
-Trae las partidas con la API pública de Chess.com.
+It loads games through Chess.com's public API. It is not affiliated with Chess.com.
 
-Contiene material de otros, con sus licencias:
+It includes work by others, under their own licenses:
 
-- El motor Stockfish.js, GPL-3.0: [motor/LEEME.md](motor/LEEME.md).
-- Las piezas, de varios autores: [piezas/LICENCIAS.md](piezas/LICENCIAS.md).
+- The Stockfish.js engine, GPL-3.0: [motor/LEEME.md](motor/LEEME.md).
+- The piece sets, by several authors: [piezas/LICENCIAS.md](piezas/LICENCIAS.md).
+
+---
+
+**Para usarlo en español:** la misma dirección, con el botón «Español».

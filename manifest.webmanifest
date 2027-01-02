@@ -1,7 +1,7 @@
 {
-  "name": "Analizador de ajedrez",
-  "short_name": "Analizador",
-  "lang": "es-AR",
+  "name": "Review Your Chess",
+  "short_name": "Review Your Chess",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
